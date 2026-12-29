@@ -1,0 +1,20 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.raish.khtimer'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId "com.raish.khtimer"
+        minSdk 21
+        targetSdk 37
+        versionCode 4
+        versionName "1.4"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}

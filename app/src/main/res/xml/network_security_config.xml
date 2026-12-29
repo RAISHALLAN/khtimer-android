@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The control page is served over plain http:// on the local network, not
+     https:// - Android blocks that by default from API 28 onward, so this
+     explicitly allows cleartext traffic to any host (it's only ever used on
+     a trusted home/hall WiFi network, never the open internet). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
